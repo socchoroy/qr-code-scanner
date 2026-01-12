@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qr code component</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+
+* {
+box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+ 
+}
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #d6e2f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ min-height: 100vh;
+}
+img{
+  height: 350px;
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+}
+.cta-section {
+    
+  border-radius: 30px;
+  
+  padding: 50px;
+   box-shadow:  inset 5px 5px 10px #000000, 
+  inset -5px -5px 10px blue;
+  transition: 0.3s;
+  border-radius: 5px;
+  background-color: #fff;
+  overflow: hidden;
+  width: 300px;
+  /* height: 50vh;  */
+}
+.cta-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+  background: white;
+  border-radius: 20px;
+  padding: 16px;
+  max-width: 320px;
+  text-align: center;
+  
+}
+.cta-text h1 {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #1f314f;
+}
+.cta-text p {
+  font-size: 15px;
+  margin-top: 15px;
+  color: #7b879d;
+  line-height: 1.5;
+}
+
+  </style>
+</head>
+<body>
+  <section class="cta-section">
+    <div class="cta-card">
+     <img src="images/image-qr-code.png" alt="Qr-code-image">
+     <div class="cta-text">
+      <h1>Improve your front-end skills by building projects</h1>
+      <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+     </div>
+    </div>
+  </section>
+</body>
+</html>
